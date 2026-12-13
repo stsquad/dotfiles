@@ -22,5 +22,8 @@ A POSIX shell script to create symbolic links in =~/bin= (or another directory g
 *** [[file:rsync-recent.py][rsync-recent.py]]
 A wrapper for =rsync= that allows syncing a subset of files based on criteria like modification time or total size. Useful for managing large directories with limited destination space.
 
+*** [[file:update-local.sh][update-local.sh]]
+Update packages installed in the home directory by cargo, pipx, uv, npm (=~/node_modules=) and rustup, plus the self-updating claude and goose CLIs. =-l= lists the managers with package counts, =-a= updates every one found, otherwise name the managers to update. =-n= is a dry run.
+
 *** [[file:shell.sh][shell.sh]]
 A terminal launcher script that selects the best available terminal (foot, alacritty, kitty, st) and configures preferred fonts and shells.
