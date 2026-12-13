@@ -10,7 +10,6 @@ bash setup_dotfiles.sh          # symlink dotfiles into $HOME
 bash dotconfig/setup.sh         # symlink dotconfig/* into ~/.config/
 bash bootstrap.sh               # full bootstrap on a new machine
 bash -n <file>.sh               # syntax-check a shell script (no test runner)
-perl -wc bin/linkbin.pl         # syntax-check Perl script
 python3 -m py_compile bin/rsync-recent.py  # syntax-check Python
 shellcheck <file>.sh            # lint shell scripts (preferred)
 ```
@@ -29,11 +28,6 @@ No single-test command exists — there are no automated tests.
 - Python 3; `#!/usr/bin/env python3`
 - `argparse` for CLI, `logging` for output (no bare `print` in main logic)
 - `lower_snake_case` for functions/variables; constants `UPPER_SNAKE_CASE`
-
-### Perl
-- Always `use strict; use warnings;` (or `-w` flag)
-- `lower_snake_case` subs; `$lower_camel` local vars
-- do not use for new scripts
 
 ### General
 - Host-specific files: `<hostname>_dot<name>` convention
